@@ -19,13 +19,14 @@
         system:
         let
           pkgs = nixpkgs.legacyPackages.${system};
-          verovio = pkgs.python3Packages.callPackage ./verovio.nix { };
+          verovio = pkgs.callPackage ./verovio.nix { };
+          python-verovio = pkgs.python3Packages.callPackage ./python-verovio.nix { inherit verovio; };
           python = pkgs.python3.withPackages (ps: [
             ps.cairosvg
             ps.lxml
             ps.pymupdf
             ps.reportlab
-            verovio
+            python-verovio
           ]);
           font = "${pkgs.liberation_ttf}/share/fonts/truetype/LiberationSerif-Regular.ttf";
           renderer = pkgs.writeShellScriptBin "render-hymn" ''
@@ -35,7 +36,7 @@
           '';
         in
         {
-          inherit renderer;
+          inherit renderer verovio python-verovio;
           default = pkgs.runCommand "it-came-upon-the-midnight-clear" { } ''
             mkdir -p "$out"
             ${renderer}/bin/render-hymn ${score} "$out/${pdf}"

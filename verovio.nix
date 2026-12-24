@@ -1,17 +1,15 @@
 {
-  buildPythonPackage,
+  stdenv,
   cmake,
   fetchPypi,
   ninja,
-  python,
-  swig,
 }:
 
-buildPythonPackage (finalAttrs: {
+stdenv.mkDerivation (finalAttrs: {
   pname = "verovio";
   version = "6.5.0";
-  format = "other";
 
+  # The source distribution contains both the C++ engine and the SWIG interface.
   src = fetchPypi {
     inherit (finalAttrs) pname version;
     hash = "sha256-F7LPUa94L38D6ybDzjZ9CfEhnAItCXrlleor2O7TbEM=";
@@ -20,19 +18,18 @@ buildPythonPackage (finalAttrs: {
   nativeBuildInputs = [
     cmake
     ninja
-    swig
   ];
 
-  # The upstream CMake install target includes the bindings and music fonts.
-  cmakeDir = "../cmake";
-  cmakeFlags = [
-    "-DBUILD_AS_PYTHON=ON"
-    "-DNO_HUMDRUM_SUPPORT=ON"
-    "-DCMAKE_INSTALL_PREFIX=${placeholder "out"}/${python.sitePackages}"
-  ];
   postPatch = ''
     patchShebangs tools/get_git_commit.sh
+    # Public headers use these flags, including for the layout of vrv::Toolkit.
+    substituteInPlace cmake/verovio.pc.in \
+      --replace-fail 'Cflags: ' 'Cflags: -DNO_RUNTIME -DNO_DARMS_SUPPORT -DNO_HUMDRUM_SUPPORT '
   '';
 
-  pythonImportsCheck = [ "verovio" ];
+  cmakeDir = "../cmake";
+  cmakeFlags = [
+    "-DBUILD_AS_LIBRARY=ON"
+    "-DNO_HUMDRUM_SUPPORT=ON"
+  ];
 })

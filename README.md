@@ -18,7 +18,7 @@ nix build
 
 Open `result/It-Came-upon-the-Midnight-Clear.pdf`.
 The first build compiles Verovio from source.
-The lock file pins Nixpkgs, including Python and Liberation Serif, and [verovio.nix](verovio.nix) pins the Verovio source and its bundled music fonts.
+The lock file pins Nixpkgs, including Python and Liberation Serif.
 
 To render a working copy directly, run
 
@@ -27,6 +27,14 @@ nix run .#renderer -- It-Came-upon-the-Midnight-Clear.musicxml proof.pdf
 ```
 
 Run `nix flake check` to render a second copy and compare it byte for byte with the default build.
+
+## Verovio packages
+
+- `nix build .#verovio` builds the [C++ shared library](verovio.nix), headers, pkg-config file, and music fonts.
+- `nix build .#python-verovio` builds the [Python bindings](python-verovio.nix) against that library.
+
+Both packages use the source pinned in [verovio.nix](verovio.nix).
+The Python extension links to `libverovio` dynamically and shares its fonts, so rebuilding the bindings alone does not recompile the engraving engine.
 
 ## Engraving
 
