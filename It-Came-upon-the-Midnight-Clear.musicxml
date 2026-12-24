@@ -871,7 +871,7 @@
         <stem>down</stem>
         <staff>1</staff>
         <notations>
-          <tied type="start" placement="below" orientation="under"/>
+          <tied type="start" line-type="dashed" placement="below" orientation="under"/>
         </notations>
       </note>
       <backup>
@@ -939,7 +939,7 @@
         <stem>up</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" placement="above" orientation="over"/>
+          <tied type="start" line-type="dashed" placement="above" orientation="over"/>
         </notations>
       </note>
       <backup>
