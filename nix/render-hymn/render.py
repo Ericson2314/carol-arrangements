@@ -211,6 +211,11 @@ def render(source, output, font, italic):
         note = lyric.getparent()
         if note.findtext("voice") == "2":
             response.append((note.get("id"), lyric.findtext("text")))
+            text = lyric.find("text")
+            if text.text.startswith("("):
+                # Reserve three figure spaces for the opening cue in Verovio.
+                # The full italic word is positioned separately in draw_lyrics.
+                text.text = "\u2007" * 3
         else:
             note.remove(lyric)
     svg = engrave(score)
