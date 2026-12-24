@@ -151,7 +151,7 @@ def draw_header(page, score):
     page.setFillColorRGB(0, 0, 0)
 
 
-def draw_lyrics(page, score, svg, top, scale):
+def draw_lyrics(page, score, svg, top, scale, response):
     words = {n.get("id"): n.findall("lyric") for n in score.findall(".//note[lyric]")}
     systems = svg.findall(".//*[@class='system']")
     if len(systems) != 4:
@@ -190,13 +190,33 @@ def draw_lyrics(page, score, svg, top, scale):
                     left = positions[i] + widths[i] / 2
                     right = positions[i + 1] - widths[i + 1] / 2
                     page.drawCentredString((left + right) / 2, y, "-")
+            if index == 0 and verse == 0:
+                italic = "LiberationSerif-Italic"
+                page.setFont(italic, SIZE)
+                edge = positions[-1] + widths[-1] / 2
+                for note_id, text in response:
+                    note = system.find(f".//*[@id='{note_id}']")
+                    width = pdfmetrics.stringWidth(text, italic, SIZE)
+                    x = max(edge + 3.6, center(note) - width / 2)
+                    page.drawString(x, y, text)
+                    edge = x + width
     if words:
         raise ValueError("Not all lyrics were printed")
 
 
-def render(source, output, font):
+def render(source, output, font, italic):
+    pdfmetrics.registerFont(TTFont("LiberationSerif-Italic", italic))
     pdfmetrics.registerFont(TTFont(FONT, font))
     score = xml.parse(source, xml.XMLParser(remove_blank_text=True, resolve_entities=False))
+    # The inner voices share one optional response on the first verse.
+    # (Singers my decide to repeat syllables or hold syllable as they please. Notation deliberately ambigious.)
+    # Remove both copies before engraving so they don't reserve extra rows.
+    response = []
+    for lyric in score.findall(".//lyric[@name='response']"):
+        note = lyric.getparent()
+        if note.findtext("voice") == "2":
+            response.append((note.get("id"), lyric.findtext("text")))
+        note.remove(lyric)
     svg = engrave(score)
     _, _, width, height = numbers(svg.find(".//*[@class='definition-scale']").get("viewBox"))
     scale = (RIGHT - LEFT) / width
@@ -205,7 +225,7 @@ def render(source, output, font):
     stream = BytesIO()
     page = Canvas(stream, pagesize=letter, invariant=True)
     draw_header(page, score)
-    draw_lyrics(page, score, svg, top, scale)
+    draw_lyrics(page, score, svg, top, scale, response)
     page.save()
 
     music = cairosvg.svg2pdf(bytestring=xml.tostring(svg))
@@ -221,5 +241,6 @@ if __name__ == "__main__":
     parser.add_argument("source", help="MusicXML score")
     parser.add_argument("output", help="output PDF")
     parser.add_argument("--font", required=True, help="Liberation Serif Regular TTF file")
+    parser.add_argument("--italic", required=True, help="Liberation Serif Italic TTF file")
     args = parser.parse_args()
-    render(args.source, args.output, args.font)
+    render(args.source, args.output, args.font, args.italic)

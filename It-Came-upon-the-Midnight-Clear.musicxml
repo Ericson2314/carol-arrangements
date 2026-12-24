@@ -1109,6 +1109,10 @@
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
+        <lyric number="1" name="response">
+          <syllabic>single</syllabic>
+          <text xml:lang="en" font-style="italic">(song</text>
+        </lyric>
       </note>
       <note id="m4v2t2">
         <pitch>
@@ -1122,6 +1126,10 @@
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
+        <lyric number="1" name="response">
+          <syllabic>single</syllabic>
+          <text xml:lang="en" font-style="italic">of</text>
+        </lyric>
       </note>
       <note id="m4v2t3">
         <pitch>
@@ -1136,6 +1144,10 @@
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
+        <lyric number="1" name="response">
+          <syllabic>single</syllabic>
+          <text xml:lang="en" font-style="italic">old)</text>
+        </lyric>
       </note>
       <note id="m4v2t4">
         <pitch>
@@ -1192,6 +1204,10 @@
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">begin</beam>
+        <lyric number="1" name="response">
+          <syllabic>single</syllabic>
+          <text xml:lang="en" font-style="italic">(song</text>
+        </lyric>
       </note>
       <note id="m4v5t2">
         <pitch>
@@ -1204,6 +1220,10 @@
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">end</beam>
+        <lyric number="1" name="response">
+          <syllabic>single</syllabic>
+          <text xml:lang="en" font-style="italic">of</text>
+        </lyric>
       </note>
       <note id="m4v5t3">
         <pitch>
@@ -1215,6 +1235,10 @@
         <type>quarter</type>
         <stem>up</stem>
         <staff>2</staff>
+        <lyric number="1" name="response">
+          <syllabic>single</syllabic>
+          <text xml:lang="en" font-style="italic">old)</text>
+        </lyric>
       </note>
       <note id="m4v5t5">
         <pitch>

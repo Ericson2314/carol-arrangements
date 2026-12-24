@@ -2,6 +2,8 @@
 
 Words by Edmund H. Sears, music by Richard Storrs Willis, arranged by John Ericson.
 
+[Download the score (PDF)](https://raw.githubusercontent.com/Ericson2314/it-came-upon-the-midnight-clear/output/It-Came-upon-the-Midnight-Clear.pdf)
+
 The engraving is all vibe-coded.
 The arranging is all me.
 
