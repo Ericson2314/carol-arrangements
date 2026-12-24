@@ -2,9 +2,13 @@
   description = "Engrave It Came upon the Midnight Clear from MusicXML";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+  inputs.verovio = {
+    url = "github:Ericson2314/verovio/distribution-support";
+    flake = false;
+  };
 
   outputs =
-    { self, nixpkgs }:
+    inputs@{ self, nixpkgs, ... }:
     let
       score = ./It-Came-upon-the-Midnight-Clear.musicxml;
       pdf = "It-Came-upon-the-Midnight-Clear.pdf";
@@ -15,31 +19,33 @@
       ];
     in
     {
+      formatter = forEachSystem (system: nixpkgs.legacyPackages.${system}.nixfmt-tree);
+
+      overlays.default = import ./nix/overlay.nix {
+        verovioSrc = inputs.verovio.outPath;
+      };
+
       packages = forEachSystem (
         system:
         let
-          pkgs = nixpkgs.legacyPackages.${system};
-          verovio = pkgs.callPackage ./verovio.nix { };
-          python-verovio = pkgs.python3Packages.callPackage ./python-verovio.nix { inherit verovio; };
-          python = pkgs.python3.withPackages (ps: [
-            ps.cairosvg
-            ps.lxml
-            ps.pymupdf
-            ps.reportlab
-            python-verovio
-          ]);
-          font = "${pkgs.liberation_ttf}/share/fonts/truetype/LiberationSerif-Regular.ttf";
-          renderer = pkgs.writeShellScriptBin "render-hymn" ''
-            # Use ReportLab's invariant timestamp in both nix build and nix run.
-            unset SOURCE_DATE_EPOCH
-            exec ${python}/bin/python3 -I ${./render.py} --font ${font} "$@"
-          '';
+          pkgs = import nixpkgs {
+            inherit system;
+            overlays = [ self.overlays.default ];
+          };
         in
         {
-          inherit renderer verovio python-verovio;
+          inherit (pkgs)
+            humlib
+            midifile
+            miniz-cpp
+            tuning-library
+            verovio
+            ;
+          python-verovio = pkgs.python3Packages.verovio;
+          renderer = pkgs.render-hymn;
           default = pkgs.runCommand "it-came-upon-the-midnight-clear" { } ''
             mkdir -p "$out"
-            ${renderer}/bin/render-hymn ${score} "$out/${pdf}"
+            ${pkgs.render-hymn}/bin/render-hymn ${score} "$out/${pdf}"
           '';
         }
       );
@@ -48,9 +54,36 @@
         system:
         let
           pkgs = nixpkgs.legacyPackages.${system};
-          inherit (self.packages.${system}) default renderer;
+          inherit (self.packages.${system}) default renderer verovio;
         in
         {
+          inherit (verovio.tests) installed pkg-config;
+          formats =
+            pkgs.runCommand "check-verovio-formats"
+              {
+                nativeBuildInputs = [
+                  verovio.bin
+                  pkgs.zip
+                ];
+              }
+              ''
+                cp ${score} score.musicxml
+                mkdir META-INF
+                cat > META-INF/container.xml <<'XML'
+                <container><rootfiles>
+                  <rootfile full-path="score.musicxml" media-type="application/vnd.recordare.musicxml+xml"/>
+                </rootfiles></container>
+                XML
+                zip -q score.mxl META-INF/container.xml score.musicxml
+                verovio --xml-id-seed 1 -o plain.svg score.musicxml
+                verovio --xml-id-seed 1 -o compressed.svg score.mxl
+                cmp plain.svg compressed.svg
+
+                # Humlib prints detailed conversion diagnostics for this score.
+                verovio -t humdrum -o score.krn score.musicxml 2>conversion.log
+                grep -Fq '**kern' score.krn
+                touch "$out"
+              '';
           reproducible = pkgs.runCommand "check-hymn-pdf" { } ''
             ${renderer}/bin/render-hymn ${score} second.pdf
             cmp ${default}/${pdf} second.pdf

@@ -1,0 +1,47 @@
+--- a/include/TuningsImpl.h
++++ b/include/TuningsImpl.h
+@@ -608,7 +608,7 @@
+ 
+     Scale s = s_;
+     KeyboardMapping k = k_;
+-    int oSP;
++    int oSP = 1;
+     if (s.count <= 0)
+         throw TuningError("Unable to tune to a scale with no notes. Your scale provided " +
+                           std::to_string(s.count) + " notes.");
+@@ -714,7 +714,7 @@
+     {
+         if (scalePositionOfTuningNote == -1 && allowTuningCenterOnUnmapped)
+         {
+-            int low, high;
++            int low = 1, high = 1;
+             bool octave_up = false;
+             bool octave_down = false;
+             float pitch_high;
+@@ -1004,7 +1004,7 @@
+         std::string s = "Invalid note name '" + noteName + "'";
+         throw TuningError(s);
+     }
+-    int scalePosition = positive_mod(it - notationMapping.names.begin() + 1, notationMapping.count);
++    int scalePosition = positive_mod(static_cast<int>(it - notationMapping.names.begin() + 1), notationMapping.count);
+     return std::min(
+         std::max(0, scalePosition + keyboardMapping.middleNote +
+                         keyboardMapping.octaveDegrees * (octave - keyboardMapping.tuningOctave)),
+@@ -1140,7 +1140,7 @@
+             std::rotate(as.notationMapping.names.begin(), as.notationMapping.names.begin() + 1,
+                         as.notationMapping.names.end());
+ 
+-            as.notationMapping.count = as.notationMapping.names.size();
++            as.notationMapping.count = static_cast<int>(as.notationMapping.names.size());
+             if (as.notationMapping.count != as.scale.count)
+             {
+                 std::string s = "Invalid NOTE_NAMES entry '" + rawText + "': Expecting " +
+@@ -1243,7 +1243,7 @@
+ 
+ inline double AbletonScale::centsForScalePosition(int scalePosition)
+ {
+-    auto n = scale.tones.size();
++    int n = static_cast<int>(scale.tones.size());
+     auto t = scale.tones[positive_mod(scalePosition, n)];
+     return t.cents + floor(1.0 * scalePosition / n) * scale.tones.back().cents;
+ }

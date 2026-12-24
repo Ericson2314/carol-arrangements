@@ -1,0 +1,114 @@
+--- a/min/humlib.cpp
++++ b/min/humlib.cpp
+@@ -1,7 +1,7 @@
+ //
+ // Programmer:    Craig Stuart Sapp <craig@ccrma.stanford.edu>
+ // Creation Date: Sat Aug  8 12:24:49 PDT 2015
+-// Last Modified: Sun Dec  6 16:32:57 CET 2026
++// Last Modified: Wed Dec  9 20:12:47 CET 2026
+ // Filename:      min/humlib.cpp
+ // URL:           https://github.com/craigsapp/humlib/blob/master/min/humlib.cpp
+ // Syntax:        C++11
+@@ -144597,6 +144597,18 @@
+ 	argv.push_back("s/=/ /g");
+ 	shed.process(argv);
+ 	shed.run(infile);
++
++	// Remove explicit vertical positioning of rests.
++	// The problem that Dorico incorrectly encodes the vocal tenor clef
++	// The score is an octave too high, and rest are also encoded too high,
++	// so this filter removes their position.
++	Tool_shed restshed;
++	vector<string> restargv;
++	restargv.push_back("shed");
++	restargv.push_back("-k");
++	restargv.push_back("-es/r[a-g]+/r/g");
++	restshed.process(restargv);
++	restshed.run(infile);
+ }
+ 
+ 
+@@ -145728,51 +145740,36 @@
+ 	}
+ 
+ 	string verse = getParamListTwo(plines, "*v:");
+-	string label = "";
+-	static string lastlabel = "";
+-
+-	if (m_showVerseQ) {
+-		if (!verse.empty()) {
+-			if (!m_refrainOnlyQ) {
+-				label = "VERSE ";
+-				label += verse;
+-			}
+-		}
+-
+-		string refrain = getParamListTwo(plines, "*rline:");
+-		if (!refrain.empty()) {
+-			label = "REFRAIN";
+-		}
+-
+-		if (verse.empty() && refrain.empty()) {
+-			if (!m_refrainOnlyQ) {
+-				label = "VERSE";
+-			}
+-		}
+-	}
+-
+-	if (label != lastlabel) {
+-		m_output << "\n!!   <td class=\"verse\" colspan=\"4\">"
+-		         << label
+-		         << "</td>";
+-	}
+-
++	string lastlabel;
+ 	HumRegex hre;
+ 
+ 	for (int i=1; i<(int)plines.size(); i++) {
+-
+ 		string plinelabel = getPlineLabel(plines[i]);
++		if (m_repeatsQ && hre.search(plinelabel, "r$")) {
++			continue;
++		}
+ 
+-		if (m_repeatsQ) {
+-			if (hre.search(plinelabel, "r$")) {
+-				continue;
++		if (m_showVerseQ) {
++			bool refrain = false;
++			for (HTp token : plines[i]) {
++				if (token->compare(0, 7, "*rline:") == 0) {
++					refrain = true;
++					break;
++				}
++			}
++			string label = refrain ? "REFRAIN" : "VERSE";
++			if (!refrain && !verse.empty()) {
++				label += " " + verse;
++			}
++			if (label != lastlabel) {
++				int colspan = m_rawQ ? 1 : (m_countQ ? 5 : 4);
++				m_output << "\n!! <tr><td class=\"verse\" colspan=\""
++				         << colspan << "\">" << label << "</td></tr>";
++				lastlabel = label;
+ 			}
+ 		}
+-
+ 		zprintPlineRow(plines[i]);
+ 	}
+-
+-	lastlabel = label;
+ }
+ 
+ 
+--- a/min/humlib.h
++++ b/min/humlib.h
+@@ -1,7 +1,7 @@
+ //
+ // Programmer:    Craig Stuart Sapp <craig@ccrma.stanford.edu>
+ // Creation Date: Sat Aug  8 12:24:49 PDT 2015
+-// Last Modified: Sun Dec  6 16:32:57 CET 2026
++// Last Modified: Wed Dec  9 20:12:47 CET 2026
+ // Filename:      min/humlib.h
+ // URL:           https://github.com/craigsapp/humlib/blob/master/min/humlib.h
+ // Syntax:        C++11

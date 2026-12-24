@@ -18,7 +18,7 @@ nix build
 
 Open `result/It-Came-upon-the-Midnight-Clear.pdf`.
 The first build compiles Verovio from source.
-The lock file pins Nixpkgs, including Python and Liberation Serif.
+The lock file pins Nixpkgs and the Verovio source from the `distribution-support` branch.
 
 To render a working copy directly, run
 
@@ -26,19 +26,33 @@ To render a working copy directly, run
 nix run .#renderer -- It-Came-upon-the-Midnight-Clear.musicxml proof.pdf
 ```
 
-Run `nix flake check` to render a second copy and compare it byte for byte with the default build.
+Run `nix flake check` to compare two PDF builds byte for byte, test the installed library and CLI,
+compare plain and compressed MusicXML engraving, and check Humdrum export.
+Run `nix fmt` to format the Nix files with nixfmt.
 
 ## Verovio packages
 
-- `nix build .#verovio` builds the [C++ shared library](verovio.nix), headers, pkg-config file, and music fonts.
-- `nix build .#python-verovio` builds the [Python bindings](python-verovio.nix) against that library.
+- `nix build '.#verovio^*'` builds the [C++ shared library](nix/verovio/package.nix), CLI, headers, pkg-config file, and music fonts.
+- `nix build .#python-verovio` builds the [Python bindings](nix/python-verovio/package.nix) against that library.
+- `nix build .#humlib .#midifile .#tuning-library .#miniz-cpp` builds the [local dependency packages](nix/).
 
-Both packages use the source pinned in [verovio.nix](verovio.nix).
+Both Verovio packages use the same source input. Run `nix flake update verovio` to advance its pin,
+or `nix build --override-input verovio ../verovio` to test a sibling checkout.
 The Python extension links to `libverovio` dynamically and shares its fonts, so rebuilding the bindings alone does not recompile the engraving engine.
+
+The native build removes the embedded libraries before configuring CMake.
+Humlib, Midifile and Tuning Library use upstream snapshots with Verovio's fixes.
+The original miniz-cpp wrapper uses Nixpkgs' miniz in place of its embedded C implementation.
+Verovio uses zlib's CRC-32 for deterministic XML IDs.
+
+To reuse the packages, add this flake's `overlays.default` to your Nixpkgs import.
+It provides `pkgs.verovio`, `pkgs.python3Packages.verovio`, `pkgs.render-hymn`
+and the four local dependencies. The score PDF is the flake's default output
+and stays outside the overlay.
 
 ## Engraving
 
-[The renderer](render.py) is tailored to this arrangement’s four systems and four verses on one US Letter page.
+[The renderer](nix/render-hymn/render.py) is tailored to this arrangement’s four systems and four verses on one US Letter page.
 It moves each pickup to the start of the next system in memory, leaving the bar structure in the source intact.
 Verovio engraves the notes in Bravura and reserves space for the lyrics.
 The renderer sets the verses as searchable text, shifting syllables just enough to leave room between words and for hyphens.

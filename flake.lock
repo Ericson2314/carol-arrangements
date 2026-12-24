@@ -18,7 +18,25 @@
     },
     "root": {
       "inputs": {
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "verovio": "verovio"
+      }
+    },
+    "verovio": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798146054,
+        "narHash": "sha256-yGXmcBy5w8XwFM4Yj7W1+5DMbDD+8RIoLBbc9KxHuJ4=",
+        "owner": "Ericson2314",
+        "repo": "verovio",
+        "rev": "b101f2be0f82f4261b5d3272f14782e9be2b687c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Ericson2314",
+        "ref": "distribution-support",
+        "repo": "verovio",
+        "type": "github"
       }
     }
   },
