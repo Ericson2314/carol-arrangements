@@ -69,12 +69,12 @@
           <fifths>-2</fifths>
           <mode>major</mode>
         </key>
-        <time print-object="no">
+        <time>
           <beats>6</beats>
           <beat-type>8</beat-type>
         </time>
         <staves>2</staves>
-        <part-symbol top-staff="1" bottom-staff="2">line</part-symbol>
+        <part-symbol top-staff="1" bottom-staff="2">bracket</part-symbol>
         <clef number="1">
           <sign>G</sign>
           <line>2</line>
