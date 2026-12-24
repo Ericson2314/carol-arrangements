@@ -110,8 +110,8 @@ def numbers(value):
 
 def place_syllables(centers, syllables):
     """Minimize squared displacement from the notes subject to readable gaps."""
-    widths = [pdfmetrics.stringWidth(text, FONT, SIZE) for _, text in syllables]
-    gaps = [7.8 if kind in ("begin", "middle") else 3.6 for kind, _ in syllables]
+    widths = [pdfmetrics.stringWidth(text, font, SIZE) for _, text, font in syllables]
+    gaps = [7.8 if kind in ("begin", "middle") else 3.6 for kind, _, _ in syllables]
     distances = [(a + b) / 2 + gap for (a, b), gap in zip(pairwise(widths), gaps)]
     offsets = list(accumulate(distances, initial=0))
 
@@ -177,29 +177,24 @@ def draw_lyrics(page, score, svg, top, scale, response):
         for verse, row in enumerate(zip(*columns, strict=True)):
             if any(int(lyric.get("number")) != verse + 1 for lyric in row):
                 raise ValueError("Inconsistent verse numbering")
-            syllables = [(l.findtext("syllabic"), l.findtext("text")) for l in row]
-            positions, widths = place_syllables(centers, syllables)
+            syllables = [(l.findtext("syllabic"), l.findtext("text"), FONT) for l in row]
+            anchors = centers.copy()
+            if index == 0 and verse == 0:
+                for note_id, text in response:
+                    anchors.append(center(system.find(f".//*[@id='{note_id}']")))
+                    syllables.append(("single", text, "LiberationSerif-Italic"))
+            positions, widths = place_syllables(anchors, syllables)
             y = middle + (1.5 - verse) * LEADING - SIZE * 0.245 + 0.3
             if index == 0:
                 page.setFont(FONT, SIZE - 0.5)
                 page.drawRightString(centers[0] - 18, y, str(verse + 1))
-            page.setFont(FONT, SIZE)
-            for i, (kind, text) in enumerate(syllables):
+            for i, (kind, text, font) in enumerate(syllables):
+                page.setFont(font, SIZE)
                 page.drawCentredString(positions[i], y, text)
                 if kind in ("begin", "middle"):
                     left = positions[i] + widths[i] / 2
                     right = positions[i + 1] - widths[i + 1] / 2
                     page.drawCentredString((left + right) / 2, y, "-")
-            if index == 0 and verse == 0:
-                italic = "LiberationSerif-Italic"
-                page.setFont(italic, SIZE)
-                edge = positions[-1] + widths[-1] / 2
-                for note_id, text in response:
-                    note = system.find(f".//*[@id='{note_id}']")
-                    width = pdfmetrics.stringWidth(text, italic, SIZE)
-                    x = max(edge + 3.6, center(note) - width / 2)
-                    page.drawString(x, y, text)
-                    edge = x + width
     if words:
         raise ValueError("Not all lyrics were printed")
 
@@ -210,14 +205,17 @@ def render(source, output, font, italic):
     score = xml.parse(source, xml.XMLParser(remove_blank_text=True, resolve_entities=False))
     # The inner voices share one optional response on the first verse.
     # (Singers my decide to repeat syllables or hold syllable as they please. Notation deliberately ambigious.)
-    # Remove both copies before engraving so they don't reserve extra rows.
+    # Let Verovio space the alto notes using the response.
     response = []
     for lyric in score.findall(".//lyric[@name='response']"):
         note = lyric.getparent()
         if note.findtext("voice") == "2":
             response.append((note.get("id"), lyric.findtext("text")))
-        note.remove(lyric)
+        else:
+            note.remove(lyric)
     svg = engrave(score)
+    for lyric in score.findall(".//lyric[@name='response']"):
+        lyric.getparent().remove(lyric)
     _, _, width, height = numbers(svg.find(".//*[@class='definition-scale']").get("viewBox"))
     scale = (RIGHT - LEFT) / width
     # Center the music between the header and bottom margin.
