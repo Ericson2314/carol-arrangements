@@ -2,6 +2,9 @@
 
 Words by Edmund H. Sears, music by Richard Storrs Willis, arranged by John Ericson.
 
+The engraving is all vibe-coded.
+The arranging is all me.
+
 Edit [the MusicXML score](It-Came-upon-the-Midnight-Clear.musicxml) to change the notes, lyrics, or credits.
 The PDF is generated from that file.
 
