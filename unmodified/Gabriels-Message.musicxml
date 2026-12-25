@@ -1,0 +1,4725 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <work>
+    <work-title>Gabriel’s Message</work-title>
+  </work>
+  <identification>
+    <creator type="composer">Basque carol</creator>
+    <creator type="lyricist">Paraphrase by Sabine Baring-Gould (1834–1924)</creator>
+    <creator type="arranger">Harm. Edgar Pettman (1865–1943)</creator>
+    <source>The Hymnal 1982, no. 265, The Annunciation (March 25)</source>
+    <source>Birjina gaztetto bat zegoen, Gabriels-message-tekstblad.pdf, p. 2 (vrijeschoolliederen.nl)</source>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>7.5</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1490</page-height>
+      <page-width>1152</page-width>
+      <page-margins type="both">
+        <left-margin>68</left-margin>
+        <right-margin>68</right-margin>
+        <top-margin>68</top-margin>
+        <bottom-margin>68</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <system-layout>
+      <system-distance>99</system-distance>
+      <top-system-distance>146</top-system-distance>
+    </system-layout>
+    <staff-layout number="2">
+      <staff-distance>174</staff-distance>
+    </staff-layout>
+    <lyric-font font-family="Times New Roman" font-size="11"/>
+  </defaults>
+  <credit page="1">
+    <credit-type>title</credit-type>
+    <credit-words default-x="576" default-y="1422" font-size="22" font-family="Times New Roman" justify="center" halign="center" valign="top">Gabriel’s Message</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="68" default-y="1356" font-size="11" font-family="Times New Roman" justify="left" halign="left" valign="top">Paraphrase by Sabine Baring-Gould (1834–1924)</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1084" default-y="1356" font-size="11" font-family="Times New Roman" justify="right" halign="right" valign="top">Basque carol</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>arranger</credit-type>
+    <credit-words default-x="1084" default-y="1329" font-size="11" font-family="Times New Roman" justify="right" halign="right" valign="top">Harm. Edgar Pettman (1865–1943)</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name print-object="no">SATB</part-name>
+      <score-instrument id="P1-I1">
+        <instrument-name>Piano</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P1-I1">
+        <midi-channel>1</midi-channel>
+        <midi-program>1</midi-program>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="0" implicit="yes">
+      <attributes>
+        <divisions>8</divisions>
+        <key>
+          <fifths>0</fifths>
+          <mode>minor</mode>
+        </key>
+        <time>
+          <beats>9</beats>
+          <beat-type>8</beat-type>
+        </time>
+        <staves>2</staves>
+        <part-symbol top-staff="1" bottom-staff="2">bracket</part-symbol>
+        <clef number="1">
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <clef number="2">
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
+      <sound tempo="99"/>
+      <note id="m0v1t0">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">The</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">“For</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">Then</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">Of</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Bir</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Ain</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Ma</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">“E</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Ha</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">“Ez</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Ma</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">O,</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>4</duration>
+      </backup>
+      <note id="m0v2t0">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>4</duration>
+      </backup>
+      <note id="m0v5t0">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>4</duration>
+      </backup>
+      <note id="m0v6t0">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="1">
+      <note id="m1v1t0">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">an</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">know</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">gen</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">her,</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ji</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">gu</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ri</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tzi</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">rek,</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">pi</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ri</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Jin</text>
+        </lyric>
+      </note>
+      <note id="m1v1t2">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">gel</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">a</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">tle</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Em</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">na</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ri</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">te</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">du</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ri</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ak</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ko</text>
+        </lyric>
+      </note>
+      <note id="m1v1t3">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Ga</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">bless</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Ma</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">man</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">gaz</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">or</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">la,</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">lu</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+      </note>
+      <note id="m1v1t5">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">bri</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ed</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ry</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">u</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tet</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">sar</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">di</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">ez,</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Sain</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">rra</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren</text>
+        </lyric>
+      </note>
+      <note id="m1v1t6">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">el</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Mo</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">meek</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">el,</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">to</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tzen,</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">an</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">lo</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ti</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">pos</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+      </note>
+      <note id="m1v1t8">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">from</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ther</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ly</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">the</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">bat</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">di</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">du</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tsa,</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">rik,</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ak</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ma</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>36</duration>
+      </backup>
+      <note id="m1v2t0">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m1v2t2">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m1v2t3">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m1v2t5">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m1v2t6">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m1v2t8">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>36</duration>
+      </backup>
+      <note id="m1v5t0">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v5t2">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v5t3">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v5t5">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v5t6">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v5t8">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>36</duration>
+      </backup>
+      <note id="m1v6t0">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v6t2">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v6t3">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v6t5">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v6t6">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m1v6t8">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="2">
+      <attributes>
+        <time>
+          <beats>12</beats>
+          <beat-type>8</beat-type>
+        </time>
+      </attributes>
+      <note id="m2v1t0">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">hea</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">thou</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">bowed</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">Christ,</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ze</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">o</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">lu</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Ma</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">har</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">hun</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">or</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">sain</text>
+        </lyric>
+      </note>
+      <note id="m2v1t3">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ven</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">shalt</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">her</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">was</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">go</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">la</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ri</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">za</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ti</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">di</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ti</text>
+        </lyric>
+      </note>
+      <note id="m2v1t6">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" placement="above"/>
+        </notations>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">came,</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">be,</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">head,</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">born</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">en</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">rik:</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu,</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">a;</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ra:</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">an:</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">a,</text>
+        </lyric>
+      </note>
+      <note id="m2v1t9">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m2v1t11">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">his</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">all</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">“To</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">in</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">kre</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">“A</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Jin</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">“Be</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">i</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">“Hao</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">be</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m2v2t0">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m2v2t3">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m2v2t6">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m2v2t9">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" placement="below"/>
+        </notations>
+      </note>
+      <note id="m2v2t11">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m2v5t0">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m2v5t3">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m2v5t6">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="start" placement="above"/>
+        </notations>
+      </note>
+      <note id="m2v5t9">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m2v5t11">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m2v6t0">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m2v6t3">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m2v6t6">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <slur type="start" number="4" placement="below"/>
+        </notations>
+      </note>
+      <note id="m2v6t9">
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <slur type="stop" number="4" placement="below"/>
+        </notations>
+      </note>
+      <note id="m2v6t11">
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <accidental parentheses="yes">sharp</accidental>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="3">
+      <print new-system="yes"/>
+      <attributes>
+        <time>
+          <beats>9</beats>
+          <beat-type>8</beat-type>
+        </time>
+      </attributes>
+      <note id="m3v1t0">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">wings</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">gen</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">me</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Beth</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">gur,</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ta</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ko</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">na</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">za</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">nai</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">kha</text>
+        </lyric>
+      </note>
+      <note id="m3v1t2">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">as</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">er</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">be</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">le</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">za</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">gra</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">be</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">nu</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">nen</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">zu</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+      </note>
+      <note id="m3v1t3">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">drift</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">a</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">as</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">hem,</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">le</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">zi</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">re</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tan</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">la</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">du</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Jin</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">gi</text>
+        </lyric>
+      </note>
+      <note id="m3v1t5">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ed</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">tions</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">it</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">all</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Jao</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">az</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">bei</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ba</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">i</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">zu</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ko</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">len</text>
+        </lyric>
+      </note>
+      <note id="m3v1t6">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">snow,</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">laud</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">pleas</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">on</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">na</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">zi</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">than</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">thu’</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">zan</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ho</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ur</text>
+        </lyric>
+      </note>
+      <note id="m3v1t8">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">his</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">and</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">eth</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">a</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">go</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">zu</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">dai</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ri,</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">zer</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">gai</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>36</duration>
+      </backup>
+      <note id="m3v2t0">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m3v2t2">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m3v2t3">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m3v2t5">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m3v2t6">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m3v2t8">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>36</duration>
+      </backup>
+      <note id="m3v5t0">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v5t2">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v5t3">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v5t5">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v5t6">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v5t8">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>36</duration>
+      </backup>
+      <note id="m3v6t0">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v6t2">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v6t3">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v6t5">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v6t6">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m3v6t8">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="4">
+      <attributes>
+        <time>
+          <beats>12</beats>
+          <beat-type>8</beat-type>
+        </time>
+      </attributes>
+      <note id="m4v1t0">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="1" type="start" placement="above"/>
+        </notations>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">eyes</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">hon</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">God,”</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Christ</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">o</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">be</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ga</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">gra</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">te</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Ma</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">bu</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tza</text>
+        </lyric>
+      </note>
+      <note id="m4v1t3">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="1" type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m4v1t5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental parentheses="yes">natural</accidental>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">as</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">or</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">she</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">mas</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">thoi</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">the</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">zi</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ho</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ri</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">txi</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">rri</text>
+        </lyric>
+      </note>
+      <note id="m4v1t6">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" placement="above"/>
+        </notations>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">flame;</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">thee,</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">said,</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">morn,</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tzen,</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">rik,</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu,</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">a:</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">la,</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">a.”</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">an,</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">a,</text>
+        </lyric>
+      </note>
+      <note id="m4v1t9">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m4v1t11">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">“All</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">thy</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">“my</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">and</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">nuiz</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Jao</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ze</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">zuk</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ez</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">Zu</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">zuk</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">zuk</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m4v2t0">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m4v2t3">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m4v2t6">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m4v2t9">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" placement="below"/>
+        </notations>
+      </note>
+      <note id="m4v2t11">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m4v5t0">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m4v5t3">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m4v5t6">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="start" placement="above"/>
+        </notations>
+      </note>
+      <note id="m4v5t9">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m4v5t11">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m4v6t0">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m4v6t3">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m4v6t6">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m4v6t9">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="stop" placement="below"/>
+        </notations>
+      </note>
+      <note id="m4v6t11">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="5">
+      <print new-system="yes" new-page="yes"/>
+      <note id="m5v1t0">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">hail,”</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">Son</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">soul</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Chris</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">et’ain</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">na</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">du</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">zi</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">gi</text>
+        </lyric>
+      </note>
+      <note id="m5v1t2">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">said</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">shall</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">shall</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">tian</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">gu</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">da</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">zi</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">zu</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">da</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">rra</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tza</text>
+        </lyric>
+      </note>
+      <note id="m5v1t3">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">he,</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">be</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">laud</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">folk</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ru</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">zu</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">an</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">sa</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">naz</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">te</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">na</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tzu</text>
+        </lyric>
+      </note>
+      <note id="m5v1t5">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">“thou</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Em</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">and</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">through</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">bat</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">re</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">us</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">be</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">gi</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ke,</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ni</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">la</text>
+        </lyric>
+      </note>
+      <note id="m5v1t6">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">low</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">man</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">mag</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">out</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">le</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">kin,</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">te</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">li</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">zu</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">ber</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tan</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">gunt,</text>
+        </lyric>
+      </note>
+      <note id="m5v1t8">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ly</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">u</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">ni</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">the</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">hi</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">be</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ga</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">an</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">nik</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">or</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">biz</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">bai</text>
+        </lyric>
+      </note>
+      <note id="m5v1t9">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">maid</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">el,</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">fy</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">world</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ne</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">be</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">er</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">di</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">kon</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Jin</text>
+        </lyric>
+      </note>
+      <note id="m5v1t11">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">en</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">by</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">his</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">will</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">di</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">eb</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">na</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">za</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">an,</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ko</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m5v2t0">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m5v2t2">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m5v2t3">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m5v2t5">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m5v2t6">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m5v2t8">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m5v2t9">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m5v2t11">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m5v5t0">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v5t2">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v5t3">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v5t5">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v5t6">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v5t8">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v5t9">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v5t11">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m5v6t0">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v6t2">
+        <pitch>
+          <step>B</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v6t3">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v6t5">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v6t6">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v6t8">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v6t9">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m5v6t11">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="6">
+      <note id="m6v1t0">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="1" type="start" placement="above" line-type="dashed"/>
+        </notations>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Ma</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">seers</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">ho</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">ev</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">bei</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ka</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tzu</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">gu</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">pli</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+      </note>
+      <note id="m6v1t3">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="1" type="stop" placement="above" line-type="dashed"/>
+        </notations>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">fore</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ly</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">er</text>
+        </lyric>
+      </note>
+      <note id="m6v1t6">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" placement="above"/>
+        </notations>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ry,</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">told,</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">Name.”</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">say—</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tzen</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ten</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren,</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tzen,</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ma</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu.”</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren,</text>
+        </lyric>
+      </note>
+      <note id="m6v1t9">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m6v1t11">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">most</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">most</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">Most</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="en">“Most</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ze</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">zi</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">hu</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">ez</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">bai</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Jao</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">bai</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m6v2t0">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="2" type="start" placement="below" line-type="dashed"/>
+        </notations>
+      </note>
+      <note id="m6v2t3">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="2" type="stop" placement="below" line-type="dashed"/>
+        </notations>
+      </note>
+      <note id="m6v2t6">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="2" type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m6v2t9">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="2" type="stop" placement="below"/>
+        </notations>
+      </note>
+      <note id="m6v2t11">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m6v5t0">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <slur number="3" type="start" placement="above" line-type="dashed"/>
+        </notations>
+      </note>
+      <note id="m6v5t3">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <slur number="3" type="stop" placement="above" line-type="dashed"/>
+        </notations>
+      </note>
+      <note id="m6v5t6">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="start" placement="above"/>
+        </notations>
+      </note>
+      <note id="m6v5t9">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m6v5t11">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m6v6t0">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <slur number="4" type="start" placement="below" line-type="dashed"/>
+        </notations>
+      </note>
+      <note id="m6v6t3">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <accidental>sharp</accidental>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <slur number="4" type="stop" placement="below" line-type="dashed"/>
+        </notations>
+      </note>
+      <note id="m6v6t6">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m6v6t9">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="stop" placement="below"/>
+        </notations>
+      </note>
+      <note id="m6v6t11">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="7">
+      <print new-system="yes"/>
+      <note id="m7v1t0">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">high</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">high</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">high</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">high</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">lu</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ta</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">et’e</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">na</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ta</text>
+        </lyric>
+      </note>
+      <note id="m7v1t2">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ly</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ly</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ly</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">ly</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tik</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ha</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ta</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">re</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ber</text>
+        </lyric>
+      </note>
+      <note id="m7v1t3">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">fa</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">fa</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">fa</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">fa</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">jai</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ta</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">gur</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">or</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">bir</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">thu</text>
+        </lyric>
+      </note>
+      <note id="m7v1t5">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">vored</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">vored</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">vored</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">vored</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">txi</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">hai</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">bat</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">za</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ji</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">gi</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ti</text>
+        </lyric>
+      </note>
+      <note id="m7v1t6">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">la</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">la</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">la</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">la</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">min</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ta</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">rrai</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">sor</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">gu</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">na,</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+      </note>
+      <note id="m7v1t9">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">dy,”</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">dy,”</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">dy.”</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">dy.”</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tza</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ten.</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">thu</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tu</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">mun</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ha</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m7v2t0">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m7v2t2">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m7v2t3">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m7v2t5">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m7v2t6">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m7v2t9">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m7v5t0">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v5t2">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v5t3">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v5t5">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v5t6">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v5t9">
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <accidental>sharp</accidental>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m7v6t0">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v6t2">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v6t3">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v6t5">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>6</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v6t6">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m7v6t9">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="8">
+      <note id="m8v1t0">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="1" type="start" placement="above"/>
+        </notations>
+        <lyric number="1" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Glo</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Glo</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Glo</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="en">Glo</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tze</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">e</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Han</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">di</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">bi</text>
+        </lyric>
+      </note>
+      <note id="m8v1t3">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <beam number="1">begin</beam>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">maz</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">bat</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">Je</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ba</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">an</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">sa</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ho</text>
+        </lyric>
+      </note>
+      <note id="m8v1t4">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ten</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>single</syllabic>
+          <text xml:lang="eu">zen</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">sus</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">te</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tzez</text>
+        </lyric>
+      </note>
+      <note id="m8v1t5">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <beam number="1">end</beam>
+        <lyric number="8" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">da</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">re</text>
+        </lyric>
+      </note>
+      <note id="m8v1t6">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" placement="above"/>
+        </notations>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ra</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ga</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">lo</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ti</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">se</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ba</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">be</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">mai</text>
+        </lyric>
+      </note>
+      <note id="m8v1t9">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" placement="above"/>
+          <slur number="1" type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m8v1t11">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>natural</accidental>
+        <stem>up</stem>
+        <staff>1</staff>
+        <lyric number="1" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">ri</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">ri</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">ri</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="en">ri</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>begin</syllabic>
+          <text xml:lang="eu">ha</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ñe</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tsa</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">a</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">ku</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">khoi</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">li</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>middle</syllabic>
+          <text xml:lang="eu">tha</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m8v2t0">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="2" type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m8v2t3">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note id="m8v2t6">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="2" type="stop" placement="below"/>
+        </notations>
+      </note>
+      <note id="m8v2t9">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m8v5t0">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>5</voice>
+        <type>half</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <slur number="3" type="start" placement="above"/>
+        </notations>
+      </note>
+      <note id="m8v5t6">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <slur number="3" type="stop" placement="above"/>
+        </notations>
+      </note>
+      <note id="m8v5t9">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+      </note>
+      <backup>
+        <duration>48</duration>
+      </backup>
+      <note id="m8v6t0">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <slur number="4" type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m8v6t3">
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note id="m8v6t6">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <slur number="4" type="stop" placement="below"/>
+        </notations>
+      </note>
+      <note id="m8v6t9">
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>6</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="9" implicit="yes">
+      <attributes>
+        <time>
+          <beats>9</beats>
+          <beat-type>8</beat-type>
+        </time>
+      </attributes>
+      <note id="m9v1t0">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="1" type="start" placement="above"/>
+        </notations>
+        <lyric number="1" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">a!</text>
+        </lyric>
+        <lyric number="2" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">a!</text>
+        </lyric>
+        <lyric number="3" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">a!</text>
+        </lyric>
+        <lyric number="4" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="en">a!</text>
+        </lyric>
+        <lyric number="5" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">ren.</text>
+        </lyric>
+        <lyric number="6" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tik.”</text>
+        </lyric>
+        <lyric number="7" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tu.</text>
+        </lyric>
+        <lyric number="8" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">na.”</text>
+        </lyric>
+        <lyric number="9" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">la?”</text>
+        </lyric>
+        <lyric number="10" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tza.</text>
+        </lyric>
+        <lyric number="11" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">an.</text>
+        </lyric>
+        <lyric number="12" placement="below">
+          <syllabic>end</syllabic>
+          <text xml:lang="eu">tzen.</text>
+        </lyric>
+      </note>
+      <note id="m9v1t6">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="1" type="stop" placement="above"/>
+        </notations>
+      </note>
+      <backup>
+        <duration>32</duration>
+      </backup>
+      <note id="m9v2t0">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>2</voice>
+        <type>half</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="2" type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m9v2t6">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <slur number="2" type="stop" placement="below"/>
+        </notations>
+      </note>
+      <backup>
+        <duration>32</duration>
+      </backup>
+      <note id="m9v5t0">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <tie type="start"/>
+        <voice>5</voice>
+        <type>half</type>
+        <dot/>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="start" placement="above"/>
+        </notations>
+      </note>
+      <note id="m9v5t6">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>5</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="stop" placement="above"/>
+        </notations>
+      </note>
+      <backup>
+        <duration>32</duration>
+      </backup>
+      <note id="m9v6t0">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>24</duration>
+        <tie type="start"/>
+        <voice>6</voice>
+        <type>half</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m9v6t0div">
+        <chord/>
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <tie type="start"/>
+        <voice>6</voice>
+        <type>half</type>
+        <dot/>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="start" placement="below"/>
+        </notations>
+      </note>
+      <note id="m9v6t6">
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="stop" placement="below"/>
+        </notations>
+      </note>
+      <note id="m9v6t6div">
+        <chord/>
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>6</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>2</staff>
+        <notations>
+          <tied type="stop" placement="below"/>
+        </notations>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+</score-partwise>

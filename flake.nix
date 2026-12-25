@@ -1,5 +1,5 @@
 {
-  description = "Engrave It Came upon the Midnight Clear from MusicXML";
+  description = "Engrave Christmas carols from MusicXML";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   inputs.verovio = {
@@ -12,6 +12,7 @@
     let
       score = ./It-Came-upon-the-Midnight-Clear.musicxml;
       pdf = "It-Came-upon-the-Midnight-Clear.pdf";
+      gabriel = ./unmodified/Gabriels-Message.musicxml;
       forEachSystem = nixpkgs.lib.genAttrs [
         "x86_64-linux"
         "aarch64-linux"
@@ -43,6 +44,10 @@
             ;
           python-verovio = pkgs.python3Packages.verovio;
           renderer = pkgs.render-hymn;
+          gabriels-message = pkgs.runCommand "gabriels-message" { } ''
+            mkdir -p "$out"
+            ${pkgs.render-hymn}/bin/render-hymn ${gabriel} "$out/Gabriels-Message.pdf"
+          '';
           default = pkgs.runCommand "it-came-upon-the-midnight-clear" { } ''
             mkdir -p "$out"
             ${pkgs.render-hymn}/bin/render-hymn ${score} "$out/${pdf}"
@@ -54,10 +59,20 @@
         system:
         let
           pkgs = nixpkgs.legacyPackages.${system};
-          inherit (self.packages.${system}) default renderer verovio;
+          inherit (self.packages.${system})
+            default
+            gabriels-message
+            renderer
+            verovio
+            ;
         in
         {
           inherit (verovio.tests) installed pkg-config;
+          gabriels-message = pkgs.runCommand "check-gabriels-message" { } ''
+            ${renderer}/bin/render-hymn ${gabriel} second.pdf
+            cmp ${gabriels-message}/Gabriels-Message.pdf second.pdf
+            touch "$out"
+          '';
           formats =
             pkgs.runCommand "check-verovio-formats"
               {

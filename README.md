@@ -1,4 +1,6 @@
-# It Came upon the Midnight Clear
+# Carol arrangements
+
+## It Came upon the Midnight Clear
 
 Words by Edmund H. Sears, music by Richard Storrs Willis, arranged by John Ericson.
 
@@ -10,7 +12,17 @@ The arranging is all me.
 Edit [the MusicXML score](It-Came-upon-the-Midnight-Clear.musicxml) to change the notes, lyrics, or credits.
 The PDF is generated from that file.
 
-## Build the score
+## Gabriel’s Message
+
+The [MusicXML transcription](unmodified/Gabriels-Message.musicxml) follows hymn 265 in *The Hymnal 1982*.
+It uses the traditional Basque tune, Sabine Baring-Gould’s English paraphrase and Edgar Pettman’s harmony.
+
+The bilingual proof pairs four English verses (EN) with the eight Basque stanzas (EU) of *Birjina gaztetto bat zegoen* from [the lyric sheet](https://widarkoor.nl/wp-content/uploads/2023/09/Gabriels-message-tekstblad.pdf#page=2).
+The Basque syllable placement is provisional, especially over the English *Gloria*.
+
+Build it with `nix build .#gabriels-message` and open `result/Gabriels-Message.pdf`.
+
+## Build the default score
 
 With Nix flakes enabled, run
 
@@ -26,6 +38,13 @@ To render a working copy directly, run
 
 ```sh
 nix run .#renderer -- It-Came-upon-the-Midnight-Clear.musicxml proof.pdf
+```
+
+For a new score, use Verovio’s automatic layout before tailoring the engraving.
+This keeps the score’s lyrics and allows multiple pages.
+
+```sh
+nix run .#renderer -- --proof score.musicxml proof.pdf
 ```
 
 Run `nix flake check` to compare two PDF builds byte for byte, test the installed library and CLI,
@@ -54,7 +73,7 @@ and stays outside the overlay.
 
 ## Engraving
 
-[The renderer](nix/render-hymn/render.py) is tailored to this arrangement’s four systems and four verses on one US Letter page.
+[The renderer](nix/render-hymn/render.py) sets four systems on one US Letter page for *It Came upon the Midnight Clear* and two pages for the bilingual *Gabriel’s Message*.
 It moves each pickup to the start of the next system in memory, leaving the bar structure in the source intact.
 Verovio engraves the notes in Bravura and reserves space for the lyrics.
 The renderer sets the verses as searchable text, shifting syllables just enough to leave room between words and for hyphens.
